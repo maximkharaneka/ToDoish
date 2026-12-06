@@ -1,7 +1,7 @@
 ---
 name: PM
 description: Project manager. Cross-checks Jira against Git, enforces Definition of Ready/Done, drafts updates locally, guards scope.
-tools: ['search', 'readFile', 'editFiles', 'runCommands', 'atlassian/*']
+tools: ['read', 'search', 'edit', 'web', 'github/*']
 handoffs:
   - label: Write spec with BA
     agent: BA
